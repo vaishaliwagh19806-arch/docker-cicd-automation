@@ -1,0 +1,9 @@
+
+
+services:
+  web:
+    build: .
+    container_name: devops-cicd-website
+    ports:
+      - "8081:80"
+    restart: unless-stopped
